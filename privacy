@@ -1,0 +1,63 @@
+  # Privacy Policy
+
+**Last updated: [2026-08-05]**
+
+## 1. What this covers
+
+This policy explains what data Mr-Big collects, how it's used, and what rights you have. It applies to anyone using the bot on Discord.
+
+## 2. Data we collect
+
+When you use the bot, we may collect:
+
+- **Discord IDs:** Your user ID, server IDs, and channel IDs where the bot is used
+- **Command logs:** The commands you run, timestamps, and which server you ran them in
+- **User-provided data:** Anything you explicitly give the bot (settings, inputs, search queries, queue items)
+- **No message reading:** The bot does not read or store message content, and does not access DMs unless you DM the bot directly
+
+## 3. Why we collect it
+
+| Data | Purpose |
+|------|---------|
+| Discord IDs | Respond to commands, remember per-server settings, ban abusive users |
+| Command logs | Debug errors, understand which features are used, prevent abuse |
+| User-provided data | Deliver the bot's actual features (your playlist, your preferences, etc.) |
+
+## 4. How long we keep it
+
+- **Discord IDs and settings:** Kept until you remove the bot from your server or request deletion
+- **Command logs:** Kept for 0 days, then deleted
+- **User-provided data:** Kept for as long as it's needed for the feature to work
+
+You can request deletion of your data at any time (see section 7).
+
+## 5. Who has access
+
+Only the bot developer has access to stored data. Data is **never** sold, shared with third parties, or used for advertising. The bot may use a hosting service (e.g., a VPS or cloud provider) to operate — that provider has infrastructure-level access but does not receive or process your data independently.
+
+## 6. Security
+
+Data is stored on secure, access-controlled servers. That said, no system is perfect — if a breach occurs, affected users will be notified via [DISCORD SERVER INVITE OR OTHER CHANNEL].
+
+## 7. Your rights
+
+You can ask us to:
+
+- Confirm whether we hold data about you
+- Provide a copy of your data
+- Delete your data
+
+To make a request, contact [YOUR EMAIL OR DISCORD USERNAME]. We'll respond within 30 days.
+
+## 8. Children
+
+The bot is not intended for anyone under 13. We don't knowingly collect data from children under 13. If you believe we have, contact us and we'll delete it immediately.
+
+## 9. Changes
+
+This policy may be updated. Continued use of the bot after changes means you accept the new policy. Major changes will be announced in [SUPPORT SERVER INVITE OR SIMILAR].
+
+## 10. Contact
+
+Mr-Big is operated by me.
+
